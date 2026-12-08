@@ -13,9 +13,6 @@ namespace C_Basics
             byte[] B = { 2, 4, 6, 8, 249 };
             Console.WriteLine("BArray is :{0}", BitConverter.ToString(B));
             
-            
-
-
             Console.WriteLine(B.GetType());
 
             Console.WriteLine();

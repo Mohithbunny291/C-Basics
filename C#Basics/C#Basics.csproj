@@ -49,11 +49,19 @@
     <Compile Include="doAppFiles.cs" />
     <Compile Include="doAppPrimitive.cs" />
     <Compile Include="doAppString.cs" />
+    <Compile Include="Fibonacci.cs" />
+    <Compile Include="GenericsExample.cs" />
     <Compile Include="GoTo.cs" />
+    <Compile Include="NonRepeatingChar.cs" />
+    <Compile Include="PassByRef.cs" />
+    <Compile Include="PassByValue.cs" />
+    <Compile Include="poly.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReverseString.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include=".editorconfig" />
     <None Include="App.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
